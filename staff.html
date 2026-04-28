@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Staff Portal - Complaint Management System</title>
+  <link rel="stylesheet" href="admin.css" />
+  <script type="module" src="staff.js" defer></script>
+</head>
+<body>
+
+  <!-- ── Detail Modal ── -->
+  <div id="detailModal" class="modal-backdrop" style="display:none;">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="modalTitle">Complaint Details</h2>
+        <button class="modal-close" id="modalClose">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <main class="admin-shell">
+    <header class="admin-header">
+      <div>
+        <p class="eyebrow">Staff Portal</p>
+        <h1>My Assigned Complaints</h1>
+      </div>
+      <div class="profile-wrapper">
+        <button class="logout-btn" id="logoutBtn">Log Out</button>
+        <span class="profile-email" id="profileEmail"></span>
+        <div class="avatar" id="avatarBtn">S</div>
+      </div>
+    </header>
+
+    <!-- Stats -->
+    <section class="stats-grid">
+      <article class="stat-card">
+        <h3>Total Assigned</h3>
+        <p id="totalAssigned">0</p>
+      </article>
+      <article class="stat-card">
+        <h3>Open</h3>
+        <p id="countOpen">0</p>
+      </article>
+      <article class="stat-card">
+        <h3>In Progress</h3>
+        <p id="countProgress">0</p>
+      </article>
+      <article class="stat-card">
+        <h3>Resolved</h3>
+        <p id="countResolved">0</p>
+      </article>
+    </section>
+
+    <!-- Assigned Complaints -->
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Assigned to Me</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>User Email</th>
+              <th>Subject</th>
+              <th>Priority</th>
+              <th>Status</th>
+              <th>📅 Submitted</th>
+              <th>⏳ In Progress</th>
+              <th>✅ Resolved</th>
+              <th>Update Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="complaintsTable"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

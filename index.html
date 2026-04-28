@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Complaint Management System</title>
+  <link rel="stylesheet" href="index.css" />
+  <script type="module" src="index.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header class="topbar">
+      <div>
+        <h1>Complaint Management System</h1>
+      </div>
+      <div class="profile-wrapper">
+        <button class="logout-btn" id="logoutBtn">Log Out</button>
+        <span class="profile-email" id="profileEmail"></span>
+        <div class="avatar" id="avatarBtn">U</div>
+      </div>
+    </header>
+
+    <section class="card card-animate">
+      <h2 id="formTitle">Add Complaint</h2>
+      <form id="complaintForm" class="form">
+        <input id="subject" type="text" placeholder="Complaint subject" required />
+        <textarea id="description" rows="4" placeholder="Complaint description" required></textarea>
+        <div class="row">
+          <select id="priority" required>
+            <option value="">Select Priority</option>
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+          </select>
+          <label class="file-label" for="attachment">
+            <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13"/>
+            </svg>
+            <span id="fileLabel">Attach file (PDF / Image)</span>
+            <input type="file" id="attachment" accept=".pdf,image/*" style="display:none" />
+          </label>
+        </div>
+        <button type="submit" class="btn">Save Complaint</button>
+      </form>
+    </section>
+
+    <section class="card card-animate delay">
+      <h2>My Complaints</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Subject</th>
+              <th>Priority</th>
+              <th>Status</th>
+              <th>Assigned To</th>
+              <th>Attachment</th>
+              <th>📅 Submitted</th>
+              <th>⏳ In Progress</th>
+              <th>✅ Resolved</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="complaintsBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

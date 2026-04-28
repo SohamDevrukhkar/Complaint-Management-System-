@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Complaint Management System</title>
+  <link rel="stylesheet" href="start.css" />
+</head>
+<body>
+
+
+  <canvas id="particle-canvas"></canvas>
+
+
+  <div class="orbs-container">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+    <div class="orb orb-5"></div>
+  </div>
+
+ 
+  <header id="main-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <svg width="20" height="20" fill="none" stroke="white" viewBox="0 0 24 24" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+          </svg>
+        </div>
+        <span class="logo-text">Complaint<span class="logo-accent">Manager</span></span>
+      </a>
+
+      <nav class="desktop-nav">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#how-it-works" class="nav-link">How It Works</a>
+        <a href="#stats" class="nav-link">Stats</a>
+      </nav>
+
+      <div class="header-btns">
+        <a href="login.html" class="btn-outline" >Login</a>
+        <a href="register.html" class="btn-primary">Register</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#features" class="mobile-link">Features</a>
+      <a href="#how-it-works" class="mobile-link">How It Works</a>
+      <a href="#stats" class="mobile-link">Stats</a>
+      <div class="mobile-btns">
+        <a href="#login" class="btn-outline">Login</a>
+        <a href="#register" class="btn-primary">Register</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+ 
+    <section class="hero" id="hero">
+      <div class="hero-inner">
+
+        <div class="hero-heading anim-fade-up" style="--delay:0.35s">
+          <h1 class="heading-line-1">Complaint Management</h1>
+          <h1 class="heading-line-2">
+            <span id="typewriter"></span><span class="cursor">|</span>
+          </h1>
+        </div>
+
+        <p class="hero-sub anim-fade-up" style="--delay:0.5s">
+          Submit, track, and resolve complaints efficiently. Our platform connects you with support teams and keeps you informed every step of the way.
+        </p>
+
+        <div class="hero-btns anim-fade-up" style="--delay:0.65s">
+          <a href="register.html" class="btn-hero-primary">
+            <span class="btn-shimmer"></span>
+            Get Started Free
+            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+            </svg>
+          </a>
+          <a href="login.html" class="btn-hero-secondary">
+            Sign In
+            <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11 16l-4-4m0 0l4-4m-4 4h14m-5 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h7a3 3 0 013 3v1"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="scroll-indicator anim-fade-up" style="--delay:1.4s">
+          <span class="scroll-label">Scroll to explore</span>
+          <div class="scroll-mouse">
+            <div class="scroll-dot"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+   
+    <section id="features" class="section">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-tag">Features</span>
+          <h2 class="section-title">Everything You Need</h2>
+          <p class="section-sub">A complete toolkit designed to streamline every aspect of complaint handling and resolution management.</p>
+        </div>
+
+        <div class="features-grid">
+
+          <div class="feature-card reveal">
+            <div class="feature-icon-wrap">
+              <svg width="26" height="26" fill="none" stroke="white" viewBox="0 0 24 24" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6m0 0v6m0-6h6m-6 0H6"/>
+              </svg>
+            </div>
+            <h3>Submit Complaints</h3>
+            <p>Easily lodge complaints with detailed descriptions and attach supporting documents in just a few clicks.</p>
+            <div class="card-line"></div>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon-wrap">
+              <svg width="26" height="26" fill="none" stroke="white" viewBox="0 0 24 24" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/>
+              </svg>
+            </div>
+            <h3>See Your Status</h3>
+            <p>Monitor your complaint status in real-time with live updates from submission through to resolution.</p>
+            <div class="card-line"></div>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon-wrap">
+              <svg width="26" height="26" fill="none" stroke="white" viewBox="0 0 24 24" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <h3>Get Resolutions</h3>
+            <p>Receive timely, transparent responses and provide feedback on the resolution quality.</p>
+            <div class="card-line"></div>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon-wrap">
+              <svg width="26" height="26" fill="none" stroke="white" viewBox="0 0 24 24" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/>
+              </svg>
+            </div>
+            <h3>Smart Notifications</h3>
+            <p>Stay informed at every step with intelligent alerts tailored to your complaint's progress.</p>
+            <div class="card-line"></div>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon-wrap">
+              <svg width="26" height="26" fill="none" stroke="white" viewBox="0 0 24 24" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+              </svg>
+            </div>
+            <h3>Secure &amp; Private</h3>
+            <p>Your data is fully encrypted and protected with enterprise-grade security at every layer.</p>
+            <div class="card-line"></div>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon-wrap">
+              <svg width="26" height="26" fill="none" stroke="white" viewBox="0 0 24 24" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+              </svg>
+            </div>
+            <h3>Analytics Dashboard</h3>
+            <p>Gain deep insights with powerful reporting tools and visual analytics for better decisions.</p>
+            <div class="card-line"></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== STATS ===================== -->
+    <section id="stats" class="section">
+      <div class="container">
+        <div class="stats-grid reveal">
+          <div class="stat-item">
+            <div class="stat-number" data-target="50000" data-suffix="+">0</div>
+            <div class="stat-label">Complaints Resolved</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-target="98" data-suffix="%">0</div>
+            <div class="stat-label">Satisfaction Rate</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-target="24" data-suffix="h">0</div>
+            <div class="stat-label">Avg Hours to Resolve</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-target="500" data-suffix="+">0</div>
+            <div class="stat-label">Organizations</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== HOW IT WORKS ===================== -->
+    <section id="how-it-works" class="section">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-tag">Process</span>
+          <h2 class="section-title">How It Works</h2>
+          <p class="section-sub">Four simple steps to resolve any complaint.</p>
+        </div>
+
+        <div class="steps-wrapper">
+          <div class="steps-line"></div>
+          <div class="steps-grid">
+
+            <div class="step-card reveal">
+              <div class="step-number">
+                <span>01</span>
+                <div class="step-ping"></div>
+              </div>
+              <h3>Create Account</h3>
+              <p>Sign up in seconds with your email and secure password.</p>
+            </div>
+
+            <div class="step-card reveal">
+              <div class="step-number">
+                <span>02</span>
+                <div class="step-ping"></div>
+              </div>
+              <h3>Submit Your Issue</h3>
+              <p>Fill in complaint details and upload any relevant documents.</p>
+            </div>
+
+            <div class="step-card reveal">
+              <div class="step-number">
+                <span>03</span>
+                <div class="step-ping"></div>
+              </div>
+              <h3>See Progress</h3>
+              <p>Follow real-time updates as your case is being handled.</p>
+            </div>
+
+            <div class="step-card reveal">
+              <div class="step-number">
+                <span>04</span>
+                <div class="step-ping"></div>
+              </div>
+              <h3>Get Resolution</h3>
+              <p>Receive the response and mark your case as resolved.</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section cta-section">
+      <div class="container">
+        <div class="cta-box reveal">
+          <div class="cta-glow"></div>
+          <div class="cta-spinner"></div>
+          <div class="cta-content">
+            <h2>Ready to Get Started?</h2>
+            <p>Join thousands of organizations that trust ComplaintManager to handle their complaint resolution process efficiently.</p>
+            <div class="cta-btns">
+              <a href="register.html" class="btn-hero-primary">
+                <span class="btn-shimmer"></span>
+                Create Account
+              </a>
+              <a href="login.html" class="btn-hero-secondary">Sign In Instead</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <div class="logo-icon logo-icon-sm">
+          <svg width="16" height="16" fill="none" stroke="white" viewBox="0 0 24 24" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+          </svg>
+        </div>
+        <span>Complaint<span class="logo-accent">Manager</span></span>
+      </div>
+      <p class="footer-copy">© 2026 ComplaintManager. Built with care for better resolutions.</p>
+    </div>
+  </footer>
+
+  <script>
+    const canvas = document.getElementById('particle-canvas');
+    const ctx = canvas.getContext('2d');
+    const colors = ['#6366f1','#8b5cf6','#a78bfa','#4f46e5','#7c3aed','#3b82f6','#06b6d4'];
+    let particles = [];
+
+    function resize() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    resize();
+    window.addEventListener('resize', resize);
+
+    function createParticle() {
+      return {
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        vx: (Math.random() - 0.5) * 0.5,
+        vy: (Math.random() - 0.5) * 0.5,
+        radius: Math.random() * 3 + 1,
+        opacity: Math.random() * 0.5 + 0.1,
+        color: colors[Math.floor(Math.random() * colors.length)]
+      };
+    }
+
+    for (let i = 0; i < 80; i++) particles.push(createParticle());
+
+    function hexToRgba(hex, alpha) {
+      const r = parseInt(hex.slice(1,3),16);
+      const g = parseInt(hex.slice(3,5),16);
+      const b = parseInt(hex.slice(5,7),16);
+      return `rgba(${r},${g},${b},${alpha})`;
+    }
+
+    function animateParticles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles.forEach((p, i) => {
+        p.x += p.vx; p.y += p.vy;
+        if (p.x < 0 || p.x > canvas.width)  p.vx *= -1;
+        if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+        ctx.fillStyle = hexToRgba(p.color, p.opacity);
+        ctx.fill();
+        for (let j = i + 1; j < particles.length; j++) {
+          const dx = p.x - particles[j].x;
+          const dy = p.y - particles[j].y;
+          const dist = Math.sqrt(dx*dx + dy*dy);
+          if (dist < 120) {
+            ctx.beginPath();
+            ctx.strokeStyle = `rgba(99,102,241,${(1 - dist/120) * 0.15})`;
+            ctx.lineWidth = 0.5;
+            ctx.moveTo(p.x, p.y);
+            ctx.lineTo(particles[j].x, particles[j].y);
+            ctx.stroke();
+          }
+        }
+      });
+      requestAnimationFrame(animateParticles);
+    }
+    animateParticles();
+
+
+    const header = document.getElementById('main-header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 20) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+    });
+
+
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open');
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('open');
+        mobileMenu.classList.remove('open');
+      });
+    });
+
+ 
+    const texts = ['Made Simple','Made Faster','Made Smarter','Made Transparent'];
+    let tIdx = 0, charIdx = 0, deleting = false;
+    const typeEl = document.getElementById('typewriter');
+
+    function type() {
+      const current = texts[tIdx];
+      if (!deleting) {
+        typeEl.textContent = current.slice(0, charIdx + 1);
+        charIdx++;
+        if (charIdx === current.length) {
+          deleting = true;
+          setTimeout(type, 2000);
+          return;
+        }
+      } else {
+        typeEl.textContent = current.slice(0, charIdx - 1);
+        charIdx--;
+        if (charIdx === 0) {
+          deleting = false;
+          tIdx = (tIdx + 1) % texts.length;
+        }
+      }
+      setTimeout(type, deleting ? 40 : 80);
+    }
+    type();
+
+
+    const revealEls = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '-60px' });
+    revealEls.forEach(el => revealObserver.observe(el));
+
+    /* ============================
+       COUNTER ANIMATION
+    ============================ */
+    const counters = document.querySelectorAll('.stat-number');
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const el = entry.target;
+          const target = parseInt(el.dataset.target);
+          const suffix = el.dataset.suffix || '';
+          let start = 0;
+          const duration = 1500;
+          const step = target / (duration / 16);
+          const timer = setInterval(() => {
+            start += step;
+            if (start >= target) {
+              el.textContent = target.toLocaleString() + suffix;
+              clearInterval(timer);
+            } else {
+              el.textContent = Math.floor(start).toLocaleString() + suffix;
+            }
+          }, 16);
+          counterObserver.unobserve(el);
+        }
+      });
+    }, { threshold: 0.5 });
+    counters.forEach(c => counterObserver.observe(c));
+  </script>
+
+</body>
+</html>
